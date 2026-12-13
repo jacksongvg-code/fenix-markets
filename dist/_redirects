@@ -1,0 +1,2 @@
+# Proxy do calendário econômico (ForexFactory) pelo próprio domínio — evita bloqueio de CORS
+/api/ff-calendar  https://nfs.faireconomy.media/ff_calendar_thisweek.json  200

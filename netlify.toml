@@ -1,0 +1,24 @@
+# Netlify (grátis): conecte o repositório ou arraste a pasta dist/ em app.netlify.com/drop
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Calendário econômico via proxy (mesmo domínio, sem CORS)
+[[redirects]]
+  from = "/api/ff-calendar"
+  to = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  status = 200
+  force = true

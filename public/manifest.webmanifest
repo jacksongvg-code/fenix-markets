@@ -1,0 +1,99 @@
+{
+  "id": "fenix-markets",
+  "name": "Fênix Markets — Agente Trader IA",
+  "short_name": "Fênix Markets",
+  "description": "Agente trader IA grátis: leitura automática de B3, EUA e Bitcoin com confluência, compra/venda/aguardar e alertas de notícias 24h.",
+  "lang": "pt-BR",
+  "start_url": "./#/agente",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04070c",
+  "theme_color": "#04070c",
+  "categories": [
+    "finance",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Fênix IA",
+      "short_name": "Fênix",
+      "description": "Agente trader IA ao vivo",
+      "url": "./#/agente",
+      "icons": [
+        {
+          "src": "./icons/fenix-96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Mercados B3 · EUA",
+      "short_name": "Mercados",
+      "description": "Ações, futuros, FIIs, ETFs, BDRs e ADRs — B3 e EUA separados",
+      "url": "./#/mercados",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Desk Fluxo",
+      "short_name": "Fluxo",
+      "description": "Dólar · Cenário Macro · Índice",
+      "url": "./#/desk",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Macrotrading Desk",
+      "short_name": "Macro",
+      "description": "Wyckoff · GEX · Checklist 4/5",
+      "url": "./#/macro",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Início",
+      "short_name": "Início",
+      "url": "./#/",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
